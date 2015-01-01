@@ -9,6 +9,7 @@ This is the "official" (if you want to call it that) JSON-Form specification:
   "description": "Field Description",
   "disabled": false,
   "placeholder": "Enter text here",
+  "options": [], // array of options for radio buttons/checkboxes/selects/etc.
   "data": { // various properties reserved for JSON-Form implementations and templates
     
   },
