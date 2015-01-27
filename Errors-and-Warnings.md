@@ -25,7 +25,7 @@ Fixes for this warning are:
 
 You may see this as `template type undefined not supported` if you do, you failed to specify a type, template or templateUrl for a field. You must specify at least one. If you do see a type there then it is likely that the specified type was never registered with the `formlyConfigProvider` using `setTemplate` or `setTemplateUrl`. Do that.
 
-# You must provide one of type, template or templateUrl for a field
+# You must provide one of type, template, or templateUrl for a field
 
 I feel like this is fairly self explanatory. Make sure you're only specifying one of the three options there for each field.
 
