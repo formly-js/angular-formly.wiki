@@ -33,6 +33,10 @@ I feel like this is fairly self explanatory. Make sure you're only specifying on
 
 Same as above.
 
+# You have specified field properties that are not allowed
+
+Formly will warn you when specifying properties that are not allowed for a field. This is to help you use formly correctly. To fix this, remove or move any of the specified extra properties to either the `data` or `templateOptions` property (`templateOptions` if it's used by the template for the field, and `data` for everything else).
+
 # All field watchers must have a listener
 
 If you're using the `watcher` property, it can be an object (called a `watcher` object) or an array of `watcher` objects. Either way, all watchers must have a `listener` property which is a string (expression) or a function. The `expression` property is optional and you will not receive a warning for this property. See the documentation for more information.
