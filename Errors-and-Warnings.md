@@ -41,6 +41,15 @@ Formly will warn you when specifying properties that are not allowed for a field
 
 If you're using the `watcher` property, it can be an object (called a `watcher` object) or an array of `watcher` objects. Either way, all watchers must have a `listener` property which is a string (expression) or a function. The `expression` property is optional and you will not receive a warning for this property. See the documentation for more information.
 
+# There was a problem setting the template for this field
+
+In the `link` function of the `formly-field` directive, a number of things happen. If any of these goes wrong, you'll see this warning logged to the console and your field will never be added. Here are a few things to check if you see this error:
+
+- Make sure you haven't seen any other warnings. If you have, fix those first.
+- If you have any [`templateManipulators`](https://github.com/formly-js/angular-formly/#templatemanipulators) running, make sure those aren't throwing errors. Formly ships with one `templateManipulator` built-in. If you believe this is the reason you're seeing the error, please [file an issue with a reproducible example](https://github.com/formly-js/angular-formly/blob/master/CONTRIBUTING.md#issues).
+- If your field specifies [`wrappers`](https://github.com/formly-js/angular-formly#wrapper-stringarray-of-strings), or the template for your field type specifies any wrappers, or you register any wrappers for that field type (or with the name `default`) then make sure that there is nothing wrong with these wrappers. It is likely that formly will let you know that something is wrong with the wrappers if there is.
+- Make sure that there's not an issue in the template itself. Angular will throw a parse error if this is the case, so you should know if this is the issue.
+
 # Notes
 
 It is recommended to disable warnings in production using `formlyConfigProvider.disableWarnings = true`. Note: This will not disable thrown errors, only the `console.warn` messages.
