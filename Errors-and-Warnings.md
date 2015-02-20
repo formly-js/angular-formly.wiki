@@ -10,7 +10,7 @@ For every field, Angular formly will attempt to set a property on the `options` 
 Fixes for this warning are:
 
 1. Add the appropriate attribute to the element with the `ng-model` attribute for the field's template so it has a name (as mentioned above)
-2. On the field options, specify `noFormControl: true`
+2. On the field options, specify `noFormControl: true`. If this is common for fields of a specific type, then use [defaultOptions](https://github.com/formly-js/angular-formly#defaultoptions-objectfunction)
 
 # Problem loading template for {templateUrl}
 
