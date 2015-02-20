@@ -5,7 +5,7 @@ Angular formly provides you with some handy warnings and errors to keep you from
 For every field, Angular formly will attempt to set a property on the `options` called `formControl`. This is the `NgModelController` for that field. Possible reasons you could be seeing this are:
 
 1. The field has no form on the scope (shouldn't happen if you're using the latest version and the `formly-form` directive)
-2. The element with the `ng-model` attribute for the field's template doesn't use the `name` property with the `id` property of the scope (i.e. `name={{::id}}` or in angular 1.2 `formly-dynamic-name="id"`) <-- this is the most likely reason
+2. The element with the `ng-model` attribute for the field's template doesn't use the `name` property with the `id` property of the scope. You shouldn't have to do this unless you are opting out of formly's built-in ][templateManipulator](https://github.com/formly-js/angular-formly#ngmodelattrstemplatemanipulator)
 
 Fixes for this warning are:
 
